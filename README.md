@@ -65,10 +65,10 @@ Block and Survival have every one of these events too, all but REWIND TIME 30S.
 
 Make the world your own in **World Rules**: always day or night, a fixed time, never rain or always a storm,
 Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, **Protect End portals**, and **New
-World Every Stream**: switch it off and your next stream carries on in the same world. **Gifted mobs** sets how long
-the mobs a gift spawns stay and what they drop. The
-**God Kit** upgrades your tools and can give your own custom kit. Chat picks mobs your way: the **Queue** at the
-speed you choose, or **Most typed**, where every few seconds the mob typed most spawns.
+World Every Stream**: switch it off and your next stream in that mode carries on in the same world (a stream in
+another mode in between starts a new one). **Gifted mobs** sets how long the mobs a gift spawns stay and what they
+drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat picks mobs your way: the
+**Queue** at the speed you choose, or **Most typed**, where every few seconds the mob typed most spawns.
 
 ## Type a Block
 - Viewers type block names in chat. Every 10 seconds (or anything from 3 to 60) the block typed most turns your
@@ -78,20 +78,21 @@ speed you choose, or **Most typed**, where every few seconds the mob typed most 
 - Your chests, spawners, beds, portals and the dragon egg never change, and neither does the space you stand in.
   Sand doesn't fall, water and lava stay in their chunk, and TNT only goes off when you light it.
 - Make your own **chunk events** for gifts: lava, water, cobweb, air or almost any block chat can vote for. What a
-  gift's chunk event places drops nothing and gives no XP, mined or blown up (gifts never give rewards); the blocks
-  chat votes in drop as usual. Gifts can also start every event (all but REWIND TIME 30S) and spawn mobs.
+  gift's chunk event places drops nothing and gives no XP, mined or blown up; the blocks chat votes in drop as usual.
+  Gifts can also start every event (all but REWIND TIME 30S) and spawn mobs, which give XP and some loot unless you
+  change it in World Rules → **Gifted mobs**.
 - Choose which blocks chat can vote for, with each block's picture from your own Minecraft.
 - The goal: beat the Ender Dragon while your chunk keeps changing.
 
 ## Survival
 - Normal Minecraft: survive, find the End and beat the Ender Dragon. Chat does nothing; your viewers' gifts do
   everything.
-- It starts as normal Minecraft (day and night, normal weather), with everything else from your Type to Spawn world
-  rules, and you can change every rule in its World Rules.
-- Gifts start events (every one but REWIND TIME 30S), spawn mobs (any of 65, from a frog to a panda, 1 to 20 at a
-  time) and change your chunk with chunk events. You choose which gift does what in Survival's Settings.
+- It starts as normal Minecraft (day and night, normal weather, and a rejoin keeps your world and inventory), with
+  everything else from your Type to Spawn world rules, and you can change every rule in its World Rules.
+- Gifts start events (every one but REWIND TIME 30S), spawn mobs (any of 65, from a frog to a panda, 1 to 20 a
+  gift) and change your chunk with chunk events. You choose which gift does what in Survival's Settings.
 - Switch off **New World Every Stream** and your next stream carries on in the same world, with your inventory and
-  the viewer mobs: a dragon run can last several streams.
+  the viewer mobs: a dragon run can last several streams, as long as you don't stream another mode in between.
 
 ## Parkour
 - **GoLive Parkour**: 100 themed rooms in 10 worlds, from the Meadowlands to the End, each with its own trick, on a
