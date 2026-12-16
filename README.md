@@ -1,10 +1,12 @@
 # GoLive Craft
 
-**Turn your TikTok LIVE into a Minecraft show.** Three modes, one click to go live:
+**Turn your TikTok LIVE into a Minecraft show.** Four modes, one click to go live:
 - **Type to Spawn**: viewers type a mob's name in chat and it spawns next to you with their name above it. Gifts
   start events, from rainbow sheep to the Kraken and Ragnarök, and they work wherever you are.
 - **Type a Block**: viewers type a block's name in chat, and every few seconds the block typed most turns your whole
   chunk into it, from the bottom of the world to the top. Beat the Ender Dragon anyway.
+- **Survival**: normal Minecraft, where you try to beat the Ender Dragon while your viewers' gifts start events,
+  spawn mobs and change your chunk.
 - **Parkour**: gifts move you up and down a 100-level course, start a reset countdown, save you or punch you.
 
 Made by MilanAHMADI
@@ -24,25 +26,25 @@ Windows 10 or 11 (64-bit). About 170 MB. GoLive Craft updates itself after that.
 
 ## Install
 1. Open the downloaded `GoLiveCraft-Setup.exe`.
-2. If Windows says **"Windows protected your PC"**, click **More info → Run anyway**. (The installer isn't
-   signed yet, so Windows doesn't know it.) If it says **Smart App Control** blocked it, there's no Run anyway:
-   turning Smart App Control off is your own choice, in Windows Security → App & browser control → Smart App
-   Control (Windows may not let you turn it back on). Or ask in the community.
+2. If Windows says **"Windows protected your PC"**, click **More info → Run anyway** (Windows says that about new
+   programs it doesn't know yet). If it says **Smart App Control** blocked it, there's no Run anyway: ask in the
+   community. Turning Smart App Control off is your own choice, and only a last resort: Windows Security → App &
+   browser control → Smart App Control (an up-to-date Windows 11 lets you turn it back on later).
 3. GoLive Craft opens. **Sign in with the email you joined the community with.**
 4. Then it walks you through setup in about 5 minutes: your names, your TikTok sign key, installing everything
    (one button), joining in Minecraft, and trying every event on yourself.
 
 ## Go live
-1. The first time: in **Modes**, press **Select mode** on Type to Spawn, Type a Block or Parkour, and choose its
+1. The first time: in **Modes**, press **Select mode** on Type to Spawn, Type a Block, Survival or Parkour, and choose its
    gifts in its **Settings** (pick any TikTok gift by its picture and name).
 2. Start your TikTok LIVE.
 3. In GoLive Craft, press **GO LIVE**.
 4. In Minecraft: **Multiplayer → Direct Connection → `localhost`**.
 
 Everything about a mode is in its **Settings**: its TikTok gifts, and for Type to Spawn its chat mobs, events and
-world rules; for Type a Block its vote, blocks, chunk events, events and world rules; for Parkour its countdown,
-saves, punches and more. Type to Spawn and Type a Block each keep their own settings: changing one never changes the
-other.
+world rules; for Type a Block its vote, blocks, chunk events, events and world rules; for Survival its chunk events,
+events and world rules; for Parkour its countdown, saves, punches and more. Type to Spawn, Type a Block and Survival
+each keep their own settings: changing one never changes another.
 
 ## Type to Spawn's events
 Every event works wherever you are: on land, in caves and tunnels, inside a house, in water and lava, in the air,
@@ -58,10 +60,13 @@ ends by itself, and anything an event breaks goes back afterwards.
 
 Plus the classics: Thanos, the U.S. Army, Herobrine, the Tsunami, Bodyguards, the God Kit and REWIND TIME 30S, and
 two new ones: **Punch** (Parkour's punch, never into lava or the void) and the **Jail** (a small cell traps you for
-30 seconds, wherever you are). Any gift can start any event: you choose them in Type to Spawn's Settings.
+30 seconds, wherever you are). Any gift can start any event: you choose them in Type to Spawn's Settings. Type a
+Block and Survival have every one of these events too, all but REWIND TIME 30S.
 
 Make the world your own in **World Rules**: always day or night, a fixed time, never rain or always a storm,
-Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, and **Protect End portals**. The
+Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, **Protect End portals**, and **New
+World Every Stream**: switch it off and your next stream carries on in the same world. **Gifted mobs** sets how long
+the mobs a gift spawns stay and what they drop. The
 **God Kit** upgrades your tools and can give your own custom kit. Chat picks mobs your way: the **Queue** at the
 speed you choose, or **Most typed**, where every few seconds the mob typed most spawns.
 
@@ -74,10 +79,19 @@ speed you choose, or **Most typed**, where every few seconds the mob typed most 
   Sand doesn't fall, water and lava stay in their chunk, and TNT only goes off when you light it.
 - Make your own **chunk events** for gifts: lava, water, cobweb, air or almost any block chat can vote for. What a
   gift's chunk event places drops nothing and gives no XP, mined or blown up (gifts never give rewards); the blocks
-  chat votes in drop as usual. Gifts can also start the God Kit, Inventory Wipe, Chunk Delete, the Jail, Punch and the
-  world events (all but REWIND).
+  chat votes in drop as usual. Gifts can also start every event (all but REWIND TIME 30S) and spawn mobs.
 - Choose which blocks chat can vote for, with each block's picture from your own Minecraft.
 - The goal: beat the Ender Dragon while your chunk keeps changing.
+
+## Survival
+- Normal Minecraft: survive, find the End and beat the Ender Dragon. Chat does nothing; your viewers' gifts do
+  everything.
+- It starts as normal Minecraft (day and night, normal weather), with everything else from your Type to Spawn world
+  rules, and you can change every rule in its World Rules.
+- Gifts start events (every one but REWIND TIME 30S), spawn mobs (any of 65, from a frog to a panda, 1 to 20 at a
+  time) and change your chunk with chunk events. You choose which gift does what in Survival's Settings.
+- Switch off **New World Every Stream** and your next stream carries on in the same world, with your inventory and
+  the viewer mobs: a dragon run can last several streams.
 
 ## Parkour
 - **GoLive Parkour**: 100 themed rooms in 10 worlds, from the Meadowlands to the End, each with its own trick, on a
