@@ -1,6 +1,7 @@
 # GoLive Craft
 
-**Turn your TikTok LIVE into a Minecraft show.** Four modes, one click to go live:
+**Turn your TikTok LIVE into a Minecraft show.** Your viewers' gifts, likes, follows and shares change your game. Four
+modes, one click to go live:
 - **Type to Spawn**: viewers type a mob's name in chat and it spawns next to you with their name above it. Gifts
   start events, from rainbow sheep to the Kraken and Ragnarök, and they work wherever you are.
 - **Type a Block**: viewers type a block's name in chat, and every few seconds the block typed most turns your whole
@@ -41,10 +42,23 @@ Windows 10 or 11 (64-bit). About 170 MB. GoLive Craft updates itself after that.
 3. In GoLive Craft, press **GO LIVE**.
 4. In Minecraft: **Multiplayer → Direct Connection → `localhost`**.
 
-Everything about a mode is in its **Settings**: its TikTok gifts, and for Type to Spawn its chat mobs, events and
-world rules; for Type a Block its vote, blocks, chunk events, events and world rules; for Survival its chunk events,
-events and world rules; for Parkour its countdown, saves, punches and more. Type to Spawn, Type a Block and Survival
-each keep their own settings: changing one never changes another.
+Everything about a mode is in its **Settings**: its TikTok gifts, its likes, follows and shares, and for Type to Spawn
+its chat mobs, events and world rules; for Type a Block its vote, blocks, chunk events, events and world rules; for
+Survival its chunk events, events and world rules; for Parkour its countdown, saves, punches and more. Type to Spawn,
+Type a Block and Survival each keep their own settings: changing one never changes another.
+
+## Likes, follows and shares
+In every mode you choose what happens when viewers like, follow or share your LIVE, on its **Likes, Follows & Shares**
+tab. For example: every follow → 10 zombies, every 1,000 likes → Acid Rain, every 5 shares → the Jail, or in Parkour
+every follow → up a level.
+- A row can do anything a gift can in that mode, and you choose both numbers: how many likes, follows or shares it takes,
+  and how many mobs come or how often it happens (up to 50 mobs, or an event up to 10 times).
+- Likes and shares count from everyone together or from the same viewer: your choice. A follow counts once per viewer
+  per stream.
+- Gifts come first: when a gift needs the place, what likes, follows and shares started ends for it (only what can't stop
+  halfway, like a Tsunami, finishes first). When there's no room for something from a like, follow or share, it waits up
+  to 5 minutes, then it's skipped.
+- It starts empty: likes, follows and shares do nothing until you add a row.
 
 ## Type to Spawn's events
 Every event works wherever you are: on land, in caves and tunnels, inside a house, in water and lava, in the air,
@@ -86,7 +100,7 @@ drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat
 
 ## Survival
 - Normal Minecraft: survive, find the End and beat the Ender Dragon. Chat does nothing; your viewers' gifts do
-  everything.
+  everything, with their likes, follows and shares if you want.
 - It starts as normal Minecraft (day and night, normal weather, and a rejoin keeps your world and inventory), with
   everything else from your Type to Spawn world rules, and you can change every rule in its World Rules.
 - Gifts start events (every one but REWIND TIME 30S), spawn mobs (any of 65, from a frog to a panda, 1 to 20 a
@@ -104,7 +118,7 @@ drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat
 - When a gift moves you up or down, the camera flies over the course to your new room first, so viewers see where
   you land.
 - Everything happens in the game: your level and run time sit low on screen, out of your way, and the reset
-  countdown shows the gift that saves you. In Parkour only gifts do something; chat doesn't spawn mobs.
+  countdown shows the gift that saves you. In Parkour chat does nothing.
 
 ## Help
 In GoLive Craft, open **Help**: common fixes, and **Copy my logs for support** (your keys and passwords are
