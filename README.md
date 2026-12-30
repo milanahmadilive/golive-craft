@@ -1,6 +1,6 @@
 # GoLive Craft
 
-**Turn your TikTok LIVE into a Minecraft show.** Your viewers' gifts, likes, follows and shares change your game. Four
+**Turn your TikTok LIVE into a Minecraft show.** Your viewers' gifts, likes, follows and shares change your game. Eight
 modes, one click to go live:
 - **Type to Spawn**: viewers type a mob's name in chat and it spawns next to you with their name above it. Gifts
   start events, from rainbow sheep to the Kraken and Ragnarök, and they work wherever you are.
@@ -8,6 +8,10 @@ modes, one click to go live:
   chunk into it, from the bottom of the world to the top. Beat the Ender Dragon anyway.
 - **Survival**: normal Minecraft, where you try to beat the Ender Dragon while your viewers' gifts start events,
   spawn mobs and change your chunk.
+- **Turn Me Into**: viewers type a mob and you turn into it, with its size, powers and weaknesses.
+- **Letter Drop**: chat picks a letter. Stand on a block that starts with it, or the ground falls away under you.
+- **Send Me To**: chat picks a place, from the Nether to the Sky, and you're sent there and have to survive it.
+- **Chat's Rules**: chat votes in rules you must obey. They stack up, and breaking one gets you punished.
 - **Parkour**: gifts move you up and down a 100-level course, start a reset countdown, save you or punch you.
 
 Made by MilanAHMADI
@@ -36,7 +40,7 @@ Windows 10 or 11 (64-bit). About 170 MB. GoLive Craft updates itself after that.
    (one button), joining in Minecraft, and trying every event on yourself.
 
 ## Go live
-1. The first time: in **Modes**, press **Select mode** on Type to Spawn, Type a Block, Survival or Parkour, and choose its
+1. The first time: in **Modes**, press **Select mode** on the mode you want, and choose its
    gifts in its **Settings** (pick any TikTok gift by its picture and name).
 2. Start your TikTok LIVE.
 3. In GoLive Craft, press **GO LIVE**.
@@ -44,8 +48,9 @@ Windows 10 or 11 (64-bit). About 170 MB. GoLive Craft updates itself after that.
 
 Everything about a mode is in its **Settings**: its TikTok gifts, its likes, follows and shares, and for Type to Spawn
 its chat mobs, events and world rules; for Type a Block its vote, blocks, chunk events, events and world rules; for
-Survival its chunk events, events and world rules; for Parkour its countdown, saves, punches and more. Type to Spawn,
-Type a Block and Survival each keep their own settings: changing one never changes another.
+Survival its chunk events, events and world rules; for the four newest modes how chat picks, every time and amount, what chat
+can pick, chunk events, events and world rules; for Parkour its countdown, saves, punches and more. Every mode
+keeps its own settings; only Parkour's day and weather follow Type to Spawn's.
 
 ## Likes, follows and shares
 In every mode you choose what happens when viewers like, follow or share your LIVE, on its **Likes, Follows & Shares**
@@ -54,7 +59,7 @@ every follow → up a level.
 - A row can do anything a gift can in that mode, and you choose both numbers: how many likes, follows or shares it takes,
   and how many mobs come or how often it happens (up to 50 mobs, or an event up to 10 times).
 - Likes and shares count from everyone together or from the same viewer: your choice. A follow counts once per viewer
-  per stream.
+  per stream, and you can let a viewer's shares count only once every few minutes.
 - Gifts come first: when a gift needs the place, what likes, follows and shares started ends for it (only what can't stop
   halfway, like a Tsunami, finishes first). When there's no room for something from a like, follow or share, it waits up
   to 5 minutes, then it's skipped.
@@ -74,8 +79,8 @@ ends by itself, and anything an event breaks goes back afterwards.
 
 Plus the classics: Thanos, the U.S. Army, Herobrine, the Tsunami, Bodyguards, the God Kit and REWIND TIME 30S, and
 two new ones: **Punch** (Parkour's punch, never into lava or the void) and the **Jail** (a small cell traps you for
-30 seconds, wherever you are). Any gift can start any event: you choose them in Type to Spawn's Settings. Type a
-Block and Survival have every one of these events too, all but REWIND TIME 30S.
+30 seconds, wherever you are). Any gift can start any event: you choose them in Type to Spawn's Settings. Every other
+mode but Parkour has every one of these events too, all but REWIND TIME 30S.
 
 Make the world your own in **World Rules**: always day or night, a fixed time, never rain or always a storm,
 Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, **Protect End portals**, and **New
@@ -107,6 +112,43 @@ drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat
   gift) and change your chunk with chunk events. You choose which gift does what in Survival's Settings.
 - Switch off **New World Every Stream** and your next stream carries on in the same world, with your inventory and
   the viewer mobs: a dragon run can last several streams, as long as you don't stream another mode in between.
+
+## Turn Me Into, Letter Drop, Send Me To and Chat's Rules
+In these four modes chat decides what happens to you next. In all of them:
+- You choose **how chat picks**: a queue where every choice waits its turn, the most typed, a random one, or the first one
+  typed.
+- **Every number is yours**: how long everything takes and how much of it comes, and which mobs, letters, places and
+  rules can come at all. **Reset to defaults** brings the start values back.
+- Gifts, likes, follows and shares start events (all but REWIND TIME 30S), spawn mobs, change your chunk, and do things only
+  that mode has. The **Test** tab tries what only that mode has, your likes, follows and shares, and made-up chat messages,
+  without any viewers.
+
+**Turn Me Into**
+- Chat types a mob and for 45 seconds you are that mob: its look (press F5), its size, its eye height, its powers and its
+  weaknesses. A chicken floats down but has only 2 hearts, a Ghast flies and shoots fireballs, a Blaze can't burn but
+  water hurts it, a Creeper explodes when you crouch for 2 seconds.
+- Gifts can keep you longer in a morph, make it giant, give you a random one, a new one every 5 seconds, or turn you
+  back into a human.
+
+**Letter Drop**
+- Chat picks a letter while you play. Then you have 10 seconds to stand on a block whose name starts with it: everything
+  else in your chunk falls away, from the top down.
+- Water catches you at the bottom, and 3 seconds later you're back on the surface. Your streak counts the rounds you
+  survive in a row.
+- Gifts can give you more time, a matching block, a shield, another letter, or drop the ground right now.
+
+**Send Me To**
+- Every minute you're sent to the place chat typed most: the Nether, the End, 12 kinds of land from the Ocean to the Deep
+  dark, 11 places like a Village, a Stronghold or an End city, the Sky, or home. You always land somewhere safe; only the
+  fall from the Sky is up to you and your water bucket.
+- Gifts can send you right away, to a random place or home, or let you stay longer.
+
+**Chat's Rules**
+- Every 2 minutes chat votes in a new rule: 10 things you mustn't do (jumping, sprinting, standing on grass…) and 10
+  curses you have to live with (tiny, half hearts, water that hurts…). They stack up.
+- The game sees every broken rule by itself and punishes you: a Punch, or another event you choose. Survive with 10 rules and
+  you win.
+- Gifts can add a rule, take rules away, or keep you safe from punishment for a while.
 
 ## Parkour
 - **GoLive Parkour**: 100 themed rooms in 10 worlds, from the Meadowlands to the End, each with its own trick, on a
