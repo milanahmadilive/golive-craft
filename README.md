@@ -37,7 +37,7 @@ Windows 10 or 11 (64-bit). About 170 MB. GoLive Craft updates itself after that.
    browser control → Smart App Control (an up-to-date Windows 11 lets you turn it back on later).
 3. GoLive Craft opens. **Sign in with the email you joined the community with.**
 4. Then it walks you through setup in about 5 minutes: your names, your TikTok sign key, installing everything
-   (one button), joining in Minecraft, and trying every event on yourself.
+   (one button), joining in Minecraft, and trying any event on yourself.
 
 ## Go live
 1. The first time: in **Modes**, press **Select mode** on the mode you want, and choose its
@@ -50,7 +50,8 @@ Everything about a mode is in its **Settings**: its TikTok gifts, its likes, fol
 its chat mobs, events and world rules; for Type a Block its vote, blocks, chunk events, events and world rules; for
 Survival its chunk events, events and world rules; for the four newest modes how chat picks, every time and amount, what chat
 can pick, chunk events, events and world rules; for Parkour its countdown, saves, punches and more. Every mode
-keeps its own settings; only Parkour's day and weather follow Type to Spawn's.
+keeps its own settings; only Parkour's day, weather, advancement pop-ups and /pause follow
+Type to Spawn's.
 
 ## Likes, follows and shares
 In every mode you choose what happens when viewers like, follow or share your LIVE, on its **Likes, Follows & Shares**
@@ -67,8 +68,9 @@ every follow → up a level.
 
 ## Type to Spawn's events
 Every event works wherever you are: on land, in caves and tunnels, inside a house, in water and lava, in the air,
-in the Nether and the End. Every show lasts 90 seconds (the helpers stay 5 minutes), builds up to a big finish and
-ends by itself, and anything an event breaks goes back afterwards.
+in the Nether and the End. Most shows last 90 seconds (the helpers stay 5 minutes), build up to a big finish and end
+by themselves, and what they break goes back afterwards. The Tsunami, Thanos, the U.S. Army and Chunk Delete can leave
+damage behind for good.
 - **Quick fun**: Anvil Rain, Goat Ram (a goat rodeo), Rainbow Sheep Party, Gravity Flip
 - **Helpers**: a Ninja Clan and a Giant Iron Golem you can ride, on your side for 5 minutes
 - **World events**: Tornado, Volcano, Meteor Strike, Earthquake, Blizzard, Zombie Horde, Acid Rain, Bee Plague,
@@ -77,13 +79,13 @@ ends by itself, and anything an event breaks goes back afterwards.
 - **Mega bosses**: the Kraken, Zeus, Dracula and Ragnarök, the end of the world in 90 seconds
 - **Minecraft's own bosses**: the Ravager, the Wither, the Warden and the Ender Dragon
 
-Plus the classics: Thanos, the U.S. Army, Herobrine, the Tsunami, Bodyguards, the God Kit and REWIND TIME 30S, and
-two new ones: **Punch** (Parkour's punch, never into lava or the void) and the **Jail** (a small cell traps you for
-30 seconds, wherever you are). Any gift can start any event: you choose them in Type to Spawn's Settings. Every other
+Plus the classics: Thanos, the U.S. Army, Herobrine, the Tsunami, Bodyguards, the God Kit, REWIND TIME 30S,
+**Punch** (Parkour's punch, never into lava or the void) and the **Jail** (a small cell traps you for 30 seconds,
+wherever you are). Any gift can start any event: you choose them in Type to Spawn's Settings. Every other
 mode but Parkour has every one of these events too, all but REWIND TIME 30S.
 
 Make the world your own in **World Rules**: always day or night, a fixed time, never rain or always a storm,
-Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, **Protect End portals**, and **New
+Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, **Protect End Portals**, and **New
 World Every Stream**: switch it off and your next stream in that mode carries on in the same world (a stream in
 another mode in between starts a new one). **Gifted mobs** sets how long the mobs a gift spawns stay and what they
 drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat picks mobs your way: the
@@ -111,13 +113,13 @@ drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat
 - Gifts start events (every one but REWIND TIME 30S), spawn mobs (any of 65, from a frog to a panda, 1 to 20 a
   gift) and change your chunk with chunk events. You choose which gift does what in Survival's Settings.
 - Switch off **New World Every Stream** and your next stream carries on in the same world, with your inventory and
-  the viewer mobs: a dragon run can last several streams, as long as you don't stream another mode in between.
+  the viewer mobs that are still there: a dragon run can last several streams, as long as you don't stream another mode in between.
 
 ## Turn Me Into, Letter Drop, Send Me To and Chat's Rules
 In these four modes chat decides what happens to you next. In all of them:
 - You choose **how chat picks**: a queue where every choice waits its turn, the most typed, a random one, or the first one
   typed.
-- **Every number is yours**: how long everything takes and how much of it comes, and which mobs, letters, places and
+- **You set the numbers**: how long everything takes and how much of it comes, and which mobs, letters, places and
   rules can come at all. **Reset to defaults** brings the start values back.
 - Gifts, likes, follows and shares start events (all but REWIND TIME 30S), spawn mobs, change your chunk, and do things only
   that mode has. The **Test** tab tries what only that mode has, your likes, follows and shares, and made-up chat messages,
@@ -131,32 +133,33 @@ In these four modes chat decides what happens to you next. In all of them:
   back into a human.
 
 **Letter Drop**
-- Chat picks a letter while you play. Then you have 10 seconds to stand on a block whose name starts with it: everything
-  else in your chunk falls away, from the top down.
+- Chat picks a letter while you play. Then you have 10 seconds to stand on a block whose English name starts with it:
+  everything else in your chunk falls away, from the top down.
 - Water catches you at the bottom, and 3 seconds later you're back on the surface. Your streak counts the rounds you
-  survive in a row.
-- Gifts can give you more time, a matching block, a shield, another letter, or drop the ground right now.
+  win in a row.
+- Gifts can give you more time, a matching block, a shield or another letter, or start the countdown right away (if it's
+  running already, the ground falls at once).
 
 **Send Me To**
-- Every minute you're sent to the place chat typed most: the Nether, the End, 12 kinds of land from the Ocean to the Deep
-  dark, 11 places like a Village, a Stronghold or an End city, the Sky, or home. You always land somewhere safe; only the
+- Every minute you're sent to the place chat typed most (a random one if nobody typed): the Nether, the End, 12 landscapes
+  from the Ocean to the Deep dark, 11 places like a Village, a Stronghold or an End city, the Sky, or home. You always land somewhere safe; only the
   fall from the Sky is up to you and your water bucket.
 - Gifts can send you right away, to a random place or home, or let you stay longer.
 
 **Chat's Rules**
 - Every 2 minutes chat votes in a new rule: 10 things you mustn't do (jumping, sprinting, standing on grass…) and 10
   curses you have to live with (tiny, half hearts, water that hurts…). They stack up.
-- The game sees every broken rule by itself and punishes you: a Punch, or another event you choose. Survive with 10 rules and
+- The game sees by itself when you break a rule and punishes you: a Punch, or another event you choose. Survive with 10 rules and
   you win.
 - Gifts can add a rule, take rules away, or keep you safe from punishment for a while.
 
 ## Parkour
 - **GoLive Parkour**: 100 themed rooms in 10 worlds, from the Meadowlands to the End, each with its own trick, on a
-  sea of clouds at sunset. Every level is a bit harder than the one before, and level 100 is an arena of its own:
+  sea of clouds at sunset. The levels get harder and harder, and level 100 is an arena of its own:
   four zones round the dragon egg.
 - You arrive in the lobby, looking over the whole course. Its portal starts a run at level 1, and the level machine
-  beside it, or the **Level Map** in your hotbar while you play, takes you back 1 level, back 10 or to any level
-  (jumping ahead is a practice run). Touch the dragon egg to win, and the ender dragon flies you home.
+  beside it continues your run or takes you to any level (jumping ahead is a practice run). While you play, the
+  **Level Map** in your hotbar takes you to any level too, or back 1 level or 10. Touch the dragon egg to win, and the ender dragon flies you home.
 - When a gift moves you up or down, the camera flies over the course to your new room first, so viewers see where
   you land.
 - Everything happens in the game: your level and run time sit low on screen, out of your way, and the reset
