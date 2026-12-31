@@ -25,7 +25,7 @@ Windows 10 or 11 (64-bit). About 170 MB. GoLive Craft updates itself after that.
 - **Membership of the community**: GoLive Craft asks for the email you joined with, and needs the internet at least
   once every 7 days
 - A Windows PC with **8 GB of memory or more** (Minecraft and the server run on the same PC)
-- **Minecraft: Java Edition**
+- **Minecraft: Java Edition**, any version from 1.20.4 on (from 1.21.11 on everything looks as it should)
 - A TikTok account that can go LIVE, and a **TikTok sign key** from [eulerstream.com](https://www.eulerstream.com)
   (the app explains it during setup).
 
@@ -44,7 +44,10 @@ Windows 10 or 11 (64-bit). About 170 MB. GoLive Craft updates itself after that.
    gifts in its **Settings** (pick any TikTok gift by its picture and name).
 2. Start your TikTok LIVE.
 3. In GoLive Craft, press **GO LIVE**.
-4. In Minecraft: **Multiplayer → Direct Connection → `localhost`**.
+4. In Minecraft: **Multiplayer → GoLive Craft** (or Direct Connection → `localhost`).
+
+It doesn't matter which Minecraft you play on. When a new one comes out, GoLive Craft gets itself ready for it, usually
+within days. Until then, pick **GoLive Craft** in the Minecraft launcher's list of versions: that one always works.
 
 Everything about a mode is in its **Settings**: its TikTok gifts, its likes, follows and shares, and for Type to Spawn
 its chat mobs, events and world rules; for Type a Block its vote, blocks, chunk events, events and world rules; for
@@ -52,6 +55,15 @@ Survival its chunk events, events and world rules; for the four newest modes how
 can pick, chunk events, events and world rules; for Parkour its countdown, saves, punches and more. Every mode
 keeps its own settings; only Parkour's day, weather, advancement pop-ups and /pause follow
 Type to Spawn's.
+
+## A new world whenever you want
+In every mode but Parkour, the big **New World** button on Go Live takes you to a brand new world in about a second.
+Nothing stops: your LIVE, the chat and the gifts carry on, and gifts that wait go on in the new world.
+- **Go back**, beside it, brings you back to your last world, where you stood and with what you had.
+- A gift, like, follow or share can start New World too: every gift makes one, one after the other. It's only on when you
+  choose a gift for it.
+- In **World Rules** you choose whether you take your things along, what new worlds are like (Normal, Superflat, Amplified,
+  Large biomes or random) and a seed.
 
 ## Likes, follows and shares
 In every mode you choose what happens when viewers like, follow or share your LIVE, on its **Likes, Follows & Shares**
@@ -65,6 +77,10 @@ every follow → up a level.
   halfway, like a Tsunami, finishes first). When there's no room for something from a like, follow or share, it waits up
   to 5 minutes, then it's skipped.
 - It starts empty: likes, follows and shares do nothing until you add a row.
+
+## Made for a 9:16 stream
+An event's name, with its icon and who sent it, is a small card in the middle of your screen, so all of it is visible in a
+vertical stream. **Text Size** and **Text Place** in World Rules change that, for a wide picture for example.
 
 ## Type to Spawn's events
 Every event works wherever you are: on land, in caves and tunnels, inside a house, in water and lava, in the air,
