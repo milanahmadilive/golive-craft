@@ -1,7 +1,7 @@
 # GoLive Craft
 
 **Turn your TikTok LIVE into a Minecraft show.** Your viewers' gifts, likes, follows and shares change your game and play
-your own sounds. Eight modes, one click to go live:
+your own sounds, with your own music in the background. Eight modes, one click to go live:
 - **Type to Spawn**: viewers type a mob's name in chat and it spawns next to you with their name above it. Gifts
   start events, from rainbow sheep to the Kraken and Ragnarök, and they work wherever you are.
 - **Type a Block**: viewers type a block's name in chat, and every few seconds the block typed most turns your whole
@@ -87,7 +87,20 @@ Any gift can play a sound: press **Add a sound** on its row and drop in an MP3 (
 - The sounds play on your PC, like the game. Once a gift has one, **How do my viewers hear them?** on the Gifts tab says how
   your streaming program picks them up, for TikTok LIVE Studio and OBS.
 
+## Your own music in the background
+Every mode has a **Music** tab in its Settings: drop in an MP3 (up to 3 hours; a WAV, OGG, M4A or FLAC file up to 10 minutes)
+and crop it to the part you like.
+- It plays on a loop or once, and starts when you go live if you want it to.
+- **Go Live** has Play, Pause and its volume, so everything is in one place while you stream.
+- Gift sounds play over it and have a volume of their own. Viewers hear both the same way.
+- Only play music you have the rights to: for other music TikTok can mute you, or take LIVE away for a while.
+
 ## Made for a 9:16 stream
+In the modes where chat picks something, the top of your screen shows it in pictures: the mob, block, place, letter or rule
+in the middle with its time running round it, what comes next beside it, and little signs for what a mob can do. They're
+drawn on your PC from your own Minecraft. **Top Of The Screen** in World Rules shows lines of text instead, and **Picture
+Size** changes how big they are.
+
 An event's name, with its icon and who sent it, is a small card in the middle of your screen, so all of it is visible in a
 vertical stream. **Text Size** and **Text Place** in World Rules change that, for a wide picture for example.
 Bigfoot's camera scenes keep what matters in the middle too, and his settings have **Cutscenes**: all of them, short or off.
