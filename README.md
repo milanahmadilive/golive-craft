@@ -1,7 +1,7 @@
 # GoLive Craft
 
-**Turn your TikTok LIVE into a Minecraft show.** Your viewers' gifts, likes, follows and shares change your game. Eight
-modes, one click to go live:
+**Turn your TikTok LIVE into a Minecraft show.** Your viewers' gifts, likes, follows and shares change your game and play
+your own sounds. Eight modes, one click to go live:
 - **Type to Spawn**: viewers type a mob's name in chat and it spawns next to you with their name above it. Gifts
   start events, from rainbow sheep to the Kraken and Ragnarök, and they work wherever you are.
 - **Type a Block**: viewers type a block's name in chat, and every few seconds the block typed most turns your whole
@@ -58,7 +58,8 @@ Type to Spawn's.
 
 ## A new world whenever you want
 In every mode but Parkour, the big **New World** button on Go Live takes you to a brand new world in about a second.
-Nothing stops: your LIVE, the chat and the gifts carry on, and gifts that wait go on in the new world.
+Nothing stops: your LIVE, the chat and the gifts carry on, and gifts that wait go on in the new world. With normal day and
+night, it's midday there.
 - **Go back**, beside it, brings you back to your last world, where you stood and with what you had.
 - A gift, like, follow or share can start New World too: every gift makes one, one after the other. It's only on when you
   choose a gift for it.
@@ -77,6 +78,14 @@ every follow → up a level.
   halfway, like a Tsunami, finishes first). When there's no room for something from a like, follow or share, it waits up
   to 5 minutes, then it's skipped.
 - It starts empty: likes, follows and shares do nothing until you add a row.
+
+## Your own sounds on gifts
+Any gift can play a sound: press **Add a sound** on its row and drop in an MP3 (or a WAV, OGG, M4A or FLAC file).
+- You choose which part of it plays, for how long and how loud, and listen to it first.
+- It plays the moment the gift comes in, with every gift of a combo, also while the event still waits for its turn.
+- A gift can also do nothing but play a sound, and likes, follows and shares can play one too.
+- The sounds play on your PC, like the game. Once a gift has one, **How do my viewers hear them?** on the Gifts tab says how
+  your streaming program picks them up, for TikTok LIVE Studio and OBS.
 
 ## Made for a 9:16 stream
 An event's name, with its icon and who sent it, is a small card in the middle of your screen, so all of it is visible in a
