@@ -81,6 +81,7 @@ every follow → up a level.
 ## Made for a 9:16 stream
 An event's name, with its icon and who sent it, is a small card in the middle of your screen, so all of it is visible in a
 vertical stream. **Text Size** and **Text Place** in World Rules change that, for a wide picture for example.
+Bigfoot's camera scenes keep what matters in the middle too, and his settings have **Cutscenes**: all of them, short or off.
 
 ## Type to Spawn's events
 Every event works wherever you are: on land, in caves and tunnels, inside a house, in water and lava, in the air,
@@ -91,7 +92,7 @@ damage behind for good.
 - **Helpers**: a Ninja Clan and a Giant Iron Golem you can ride, on your side for 5 minutes
 - **World events**: Tornado, Volcano, Meteor Strike, Earthquake, Blizzard, Zombie Horde, Acid Rain, Bee Plague,
   Gravity Collapse
-- **Bosses**: Frankenstein's Monster, Bigfoot, the Mummy
+- **Bosses**: Frankenstein's Monster, Bigfoot (four and a half blocks tall, with his own camera scenes), the Mummy
 - **Mega bosses**: the Kraken, Zeus, Dracula and Ragnarök, the end of the world in 90 seconds
 - **Minecraft's own bosses**: the Ravager, the Wither, the Warden and the Ender Dragon
 
