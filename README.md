@@ -3,7 +3,7 @@
 **Turn your TikTok LIVE into a Minecraft show.** Your viewers' gifts, likes, follows and shares change your game and play
 your own sounds, with your own music in the background. Eight modes, one click to go live:
 - **Type to Spawn**: viewers type a mob's name in chat and it spawns next to you with their name above it. Gifts
-  start events, from rainbow sheep to the Kraken and Ragnarök, and they work wherever you are.
+  start events, from a goat rodeo to the Kraken and Ragnarök, and they work wherever you are.
 - **Type a Block**: viewers type a block's name in chat, and every few seconds the block typed most turns your whole
   chunk into it, from the bottom of the world to the top. Beat the Ender Dragon anyway.
 - **Survival**: normal Minecraft, where you try to beat the Ender Dragon while your viewers' gifts start events,
@@ -98,34 +98,33 @@ and crop it to the part you like.
 ## Made for a 9:16 stream
 In the modes where chat picks something, the top of your screen shows it in pictures: the mob, block, place, letter or rule
 in the middle with its time running round it, what comes next beside it, and little signs for what a mob can do. They're
-drawn on your PC from your own Minecraft. **Top Of The Screen** in World Rules shows lines of text instead, and **Picture
-Size** changes how big they are.
+drawn on your PC from your own Minecraft. **Top of the screen** in World Rules shows lines of text instead, and **Picture
+size** changes how big they are.
 
 An event's name, with its icon and who sent it, is a small card in the middle of your screen, so all of it is visible in a
-vertical stream. **Text Size** and **Text Place** in World Rules change that, for a wide picture for example.
+vertical stream. **Text size** and **Text place** in World Rules change that, for a wide picture for example.
 Bigfoot's camera scenes keep what matters in the middle too, and his settings have **Cutscenes**: all of them, short or off.
 
 ## Type to Spawn's events
 Every event works wherever you are: on land, in caves and tunnels, inside a house, in water and lava, in the air,
-in the Nether and the End. Most shows last 90 seconds (the helpers stay 5 minutes), build up to a big finish and end
+in the Nether and the End. Most shows last 90 seconds (a Bodyguard stays 5 minutes), build up to a big finish and end
 by themselves, and what they break goes back afterwards. The Tsunami, Thanos, the U.S. Army and Chunk Delete can leave
 damage behind for good.
-- **Quick fun**: Anvil Rain, Goat Ram (a goat rodeo), Rainbow Sheep Party, Gravity Flip
-- **Helpers**: a Ninja Clan and a Giant Iron Golem you can ride, on your side for 5 minutes
-- **World events**: Tornado, Volcano, Meteor Strike, Earthquake, Blizzard, Zombie Horde, Acid Rain, Bee Plague,
-  Gravity Collapse
-- **Bosses**: Frankenstein's Monster, Bigfoot (four and a half blocks tall, with his own camera scenes), the Mummy
-- **Mega bosses**: the Kraken, Zeus, Dracula and Ragnarök, the end of the world in 90 seconds
-- **Minecraft's own bosses**: the Ravager, the Wither, the Warden and the Ender Dragon
+- **Quick fun**: Punch (never into lava or the void), Goat Ram (a goat rodeo), Gravity Flip, Jail (a small cell traps you
+  for 30 seconds, wherever you are), Inventory Wipe
+- **Helpers**: the God Kit and Bodyguards
+- **Travel**: to the Nether and back, to the End and back, a New World, Rewind
+- **World events**: Chunk Delete, Tsunami, Tornado, Meteor Strike, Volcano, Earthquake, Blizzard, Acid Rain, Gravity Collapse
+- **Attacks**: Zombie Horde, Bee Plague, the U.S. Army, the Kraken and Ragnarök, the end of the world in 90 seconds
+- **Bosses**: Bigfoot (four and a half blocks tall, with his own camera scenes), the Mummy, Dracula, Zeus, Herobrine,
+  Thanos, and Minecraft's own: the Warden, the Wither and the Ender Dragon
 
-Plus the classics: Thanos, the U.S. Army, Herobrine, the Tsunami, Bodyguards, the God Kit, REWIND TIME 30S,
-**Punch** (Parkour's punch, never into lava or the void) and the **Jail** (a small cell traps you for 30 seconds,
-wherever you are). Any gift can start any event: you choose them in Type to Spawn's Settings. Every other
-mode but Parkour has every one of these events too, all but REWIND TIME 30S.
+Any gift can start any event: you choose them in Type to Spawn's Settings. Every other
+mode but Parkour has every one of these events too, all but Rewind.
 
 Make the world your own in **World Rules**: always day or night, a fixed time, never rain or always a storm,
-Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, **Protect End Portals**, and **New
-World Every Stream**: switch it off and your next stream in that mode carries on in the same world (a stream in
+Easy, Normal or Hard, keep your inventory, monsters on or off, fire spreading, **Protect End portals**, and **New
+world every stream**: switch it off and your next stream in that mode carries on in the same world (a stream in
 another mode in between starts a new one). **Gifted mobs** sets how long the mobs a gift spawns stay and what they
 drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat picks mobs your way: the
 **Queue** at the speed you choose, or **Most typed**, where every few seconds the mob typed most spawns.
@@ -139,7 +138,7 @@ drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat
   Sand doesn't fall, water and lava stay in their chunk, and TNT only goes off when you light it.
 - Make your own **chunk events** for gifts: lava, water, cobweb, air or almost any block chat can vote for. What a
   gift's chunk event places drops nothing and gives no XP, mined or blown up; the blocks chat votes in drop as usual.
-  Gifts can also start every event (all but REWIND TIME 30S) and spawn mobs, which give XP and some loot unless you
+  Gifts can also start every event (all but Rewind) and spawn mobs, which give XP and some loot unless you
   change it in World Rules → **Gifted mobs**.
 - Choose which blocks chat can vote for, with each block's picture from your own Minecraft.
 - The goal: beat the Ender Dragon while your chunk keeps changing.
@@ -149,9 +148,9 @@ drop. The **God Kit** upgrades your tools and can give your own custom kit. Chat
   everything, with their likes, follows and shares if you want.
 - It starts as normal Minecraft (day and night, normal weather, and a rejoin keeps your world and inventory), with
   everything else from your Type to Spawn world rules, and you can change every rule in its World Rules.
-- Gifts start events (every one but REWIND TIME 30S), spawn mobs (any of 65, from a frog to a panda, 1 to 20 a
+- Gifts start events (every one but Rewind), spawn mobs (any of 65, from a frog to a panda, 1 to 20 a
   gift) and change your chunk with chunk events. You choose which gift does what in Survival's Settings.
-- Switch off **New World Every Stream** and your next stream carries on in the same world, with your inventory and
+- Switch off **New world every stream** and your next stream carries on in the same world, with your inventory and
   the viewer mobs that are still there: a dragon run can last several streams, as long as you don't stream another mode in between.
 
 ## Turn Me Into, Letter Drop, Send Me To and Chat's Rules
@@ -160,7 +159,7 @@ In these four modes chat decides what happens to you next. In all of them:
   typed.
 - **You set the numbers**: how long everything takes and how much of it comes, and which mobs, letters, places and
   rules can come at all. **Reset to defaults** brings the start values back.
-- Gifts, likes, follows and shares start events (all but REWIND TIME 30S), spawn mobs, change your chunk, and do things only
+- Gifts, likes, follows and shares start events (all but Rewind), spawn mobs, change your chunk, and do things only
   that mode has. The **Test** tab tries what only that mode has, your likes, follows and shares, and made-up chat messages,
   without any viewers.
 
